@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #702080;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Navbar */
+header {
+    background: #c415d4;
+    padding: 15px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 50px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+.hero h3 {
+    color: #38bdf8;
+    margin: 10px 0;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    background: #b82994;
+    padding: 10px 20px;
+    color: #000;
+    text-decoration: none;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+
+.btn-outline {
+    border: 2px solid #810d8b88;
+    padding: 10px 20px;
+    color: #38bdf8;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.section {
+    padding: 100px 50px;
+    text-align: center;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.skill-card {
+    background: #ff00ea94;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+/* Projects */
+.project-card {
+    background: #ff00ea94;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+.project-card a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    .hero {
+        padding: 0 20px;
+    }
+
+    .section {
+        padding: 80px 20px;
+    }
+}
+ul{
+    text-align: left;
+}
+h2{
+    color:deeppink;
+}
+h3{
+    color:rgb(61, 16, 55);
+}
+h4{
+    color:aqua;
+}
